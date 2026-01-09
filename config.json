@@ -1,0 +1,25 @@
+{
+  "base_url": "https://changjiang.yuketang.cn",
+  "courses": [
+    {
+      "name": "无机及分析化学Ⅰ",
+      "url": "https://changjiang.yuketang.cn/v2/web/studentLog/21775030",
+      "enabled": true
+    }
+  ],
+  "browser": {
+    "width": 1920,
+    "height": 1080,
+    "headless": false
+  },
+  "automation": {
+    "interval": 3.0,
+    "error_handling": "skip",
+    "save_log": true
+  },
+  "injection": {
+    "timeout": 30,
+    "wait_for_load": true,
+    "default_script": "D:\\Code\\Study\\YKT\\20260108_2\\@Scripts\\Injection\\injection_scripts\\video_control.js"
+  }
+}

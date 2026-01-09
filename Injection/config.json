@@ -1,0 +1,22 @@
+{
+  "browser": {
+    "width": 1920,
+    "height": 1080,
+    "headless": false
+  },
+  "injection": {
+    "timeout": 30,
+    "wait_for_load": true,
+    "default_script": "./Injection/injection_scripts/video_control.js"
+  },
+  "logging": {
+    "log_dir": "./injection_logs",
+    "level": "INFO",
+    "output_to_console": true,
+    "output_to_file": true
+  },
+  "scripts": {
+    "script_dir": "./injection_scripts",
+    "supported_extensions": [".js", ".mjs"]
+  }
+}
